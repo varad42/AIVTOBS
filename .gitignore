@@ -1,3 +1,15 @@
+# Credentials and session data
+youtube_cookies*.txt
+*.cookies
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+service-account*.json
+credentials.json
+token.json
+
 # Python
 __pycache__/
 *.pyc
